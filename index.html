@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Spider-Man Universe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="site-header">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="spider-man.html">Spider-Man</a>
+            <a href="green-goblin.html">Green Goblin</a>
+            <a href="doctor-octopus.html">Doctor Octopus</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Spider-Man Universe</h1>
+
+        <p>
+            Spider-Man is one of my favorite superheroes. He is also one of
+            the most well-known characters in Marvel. Spider-Man has special
+            powers such as climbing walls, having a spider-sense, and using
+            webs to move around the city.
+        </p>
+
+        <p>
+            There are many different characters in the Spider-Man universe.
+            Some of them are heroes, while others are villains. On this
+            website, I will talk about Spider-Man, Green Goblin, and Doctor
+            Octopus.
+        </p>
+
+        <h2>Characters</h2>
+
+        <section class="card-row" aria-label="Explore characters">
+            <article class="card">
+                <h2>Spider-Man</h2>
+                <p>Learn about Peter Parker, his powers, and how he helps people.</p>
+                <a href="spider-man.html">Read more</a>
+            </article>
+            <article class="card">
+                <h2>Green Goblin</h2>
+                <p>Discover Norman Osborn and the technology behind the Green Goblin.</p>
+                <a href="green-goblin.html">Read more</a>
+            </article>
+            <article class="card">
+                <h2>Doctor Octopus</h2>
+                <p>Explore Otto Octavius and his powerful mechanical arms.</p>
+                <a href="doctor-octopus.html">Read more</a>
+            </article>
+        </section>
+
+        <section class="quiz" aria-labelledby="quiz-title">
+            <h2 id="quiz-title">Spider-Man Villains Quiz</h2>
+            <p>Test what you know about Spider-Man and his villains. Choose an answer for each question.</p>
+            <div id="quiz-area">
+                <p id="question-number" aria-live="polite">Question 1 of 5</p>
+                <h3 id="question-text">Loading question...</h3>
+                <label for="answer">Choose your answer:</label>
+                <select id="answer" name="answer">
+                    <option value="">-- Select an answer --</option>
+                </select>
+                <button type="button" id="check-answer">Check answer</button>
+                <p id="quiz-feedback" role="status" aria-live="polite"></p>
+                <p id="quiz-score">Score: 0 / 5</p>
+                <button type="button" id="next-question" hidden>Next question</button>
+                <button type="button" id="restart-quiz" hidden>Try again</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created by Rijan Giri</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

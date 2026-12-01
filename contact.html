@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Contact - Spider-Man</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="site-header">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="spider-man.html">Spider-Man</a>
+            <a href="green-goblin.html">Green Goblin</a>
+            <a href="doctor-octopus.html">Doctor Octopus</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Spider-Man Fan Contact Form</h1>
+
+        <p>Use this form to share your thoughts about Spider-Man.</p>
+        <form action="https://webhook.site/a95caa78-93f7-4958-8445-28a25cf204cd" method="POST">
+
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <br><br>
+
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age">
+
+    <br><br>
+
+    <label for="phone">Phone Number:</label>
+    <input 
+        type="tel" 
+        id="phone" 
+        name="phone"
+        pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+        title="Please enter your phone number in the format 123-456-7890">
+
+    <br><br>
+
+    <label for="favorite">Favorite Spider-Man:</label>
+    <select id="favorite" name="favorite" required>
+        <option value="">-- Please choose one --</option>
+        <option value="peter-parker">Peter Parker</option>
+        <option value="miles-morales">Miles Morales</option>
+        <option value="spider-gwen">Spider-Gwen</option>
+        <option value="other">Other</option>
+    </select>
+
+    <br><br>
+
+    <fieldset>
+        <legend>What do you like about Spider-Man?</legend>
+
+        <input type="checkbox" id="movies" name="interest" value="movies">
+        <label for="movies">Movies</label>
+
+        <input type="checkbox" id="comics" name="interest" value="comics">
+        <label for="comics">Comics</label>
+
+        <input type="checkbox" id="characters" name="interest" value="characters">
+        <label for="characters">Characters</label>
+    </fieldset>
+
+    <br>
+
+    <label for="message">Your Message:</label><br>
+    <textarea id="message" name="message" rows="5" cols="40"></textarea>
+
+    <br><br>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+</form>
+
+<h2>Spider-Man Media</h2>
+
+<h3>Video</h3>
+
+<video controls width="500">
+    <source src="media/clip.mp4" type="video/mp4">
+    Your browser does not support the video element.
+</video>
+
+<h3>Audio</h3>
+
+<audio controls>
+    <source src="media/theme.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+<img src="images/divider.png" alt="">
+
+    </main>
+
+
+    <footer>
+        <p>Spider-Man Fan Website</p>
+    </footer>
+
+</body>
+</html>
